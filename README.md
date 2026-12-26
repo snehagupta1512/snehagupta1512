@@ -8,7 +8,7 @@ I am a **Data Analyst with 3+ years of experience** in e-commerce, retail, FMCG,
 
 - **Business Intelligence:** Designing dashboards that leadership can use every day.
 - **Marketing Analytics:** Measuring campaigns, budgets and performance.
-- **Customer Analytics:** Studying buying behaviour and customer drop-off.
+- **Customer Analytics:** Studying buying behaviour and spending patterns.
 - **Pricing Analytics:** Finding gaps and opportunities through competitor pricing.
 - **Process Automation:** Turning manual reports into automated ones.
 
